@@ -1,0 +1,19 @@
+# python-healthtech-magic-link
+
+> A typed Python appointment workflow for patient-safe magic-link sign-in notifications.
+
+## What this repository proves
+
+User outcome: A focused appointment decision with typed requests and patient-safe email delivery.
+Use case: patient sign-in
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.session.create`
+
+Infrai capabilities used: auth.session.create, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_magic_link_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
